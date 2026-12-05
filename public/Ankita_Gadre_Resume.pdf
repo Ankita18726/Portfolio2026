@@ -1,0 +1,79 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 4 0 R /F2 5 0 R >> >> /Contents 6 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+6 0 obj
+<< /Length 4592 >>
+stream
+0 0 0 rg
+BT /F2 18 Tf 1 0 0 1 50 755 Tm (Ankita Milind Gadre) Tj ET
+BT /F1 9.5 Tf 1 0 0 1 50 738 Tm (+91 8433626804  |  agadre412@gmail.com  |  linkedin.com/in/ankita-gadre  |  github.com/Ankita18726) Tj ET
+BT /F1 9.5 Tf 1 0 0 1 50 720 Tm (Computer Engineering student at DBIT with strong skills in full-stack development, game design, and problem-solving.) Tj ET
+BT /F1 9.5 Tf 1 0 0 1 50 707 Tm (Hands-on experience in REST APIs, Cloud \(AWS\), and end-to-end testing.) Tj ET
+BT /F2 11 Tf 1 0 0 1 50 682 Tm (EDUCATION) Tj ET
+BT /F2 10 Tf 1 0 0 1 50 666 Tm (Don Bosco Institute of Technology \(DBIT\), Mumbai, India          2023 - Present) Tj ET
+BT /F1 9.5 Tf 1 0 0 1 50 653 Tm (B.E. Computer Engineering  |  CGPA: 9.67) Tj ET
+BT /F1 9 Tf 1 0 0 1 56 640 Tm (- Relevant Coursework: Data Structures & Algorithms, Machine Learning, Database Systems, Computer Networks) Tj ET
+BT /F1 9 Tf 1 0 0 1 56 627 Tm (- Class XII: 82% \(HSC, 2023\)  |  Class X: 96% \(SSC, 2021\)  |  No backlogs) Tj ET
+BT /F2 11 Tf 1 0 0 1 50 602 Tm (EXPERIENCE) Tj ET
+BT /F2 9.5 Tf 1 0 0 1 50 586 Tm (Teaching Intern - C Programming Instructor  |  CrEAST DBIT \(L&T Sponsored\)          Jul 2025 - Dec 2025) Tj ET
+BT /F1 9 Tf 1 0 0 1 56 573 Tm (- Designed and delivered an 8-week C programming curriculum; mentored 30+ students in structured lab) Tj ET
+BT /F1 9 Tf 1 0 0 1 56 561 Tm (  sessions, root-cause debugging, and adhering to standard coding best practices.) Tj ET
+BT /F2 9.5 Tf 1 0 0 1 50 543 Tm (MERN Stack Developer - Full-Stack App Development  |  Sapphire Infocom Pvt. Ltd.     Aug 2025 - Nov 2025) Tj ET
+BT /F1 9 Tf 1 0 0 1 56 530 Tm (- Built scalable REST APIs, database schemas, and responsive React interfaces in an Agile team;) Tj ET
+BT /F1 9 Tf 1 0 0 1 56 518 Tm (  authored API documentation and unit test protocols with QA.) Tj ET
+BT /F2 11 Tf 1 0 0 1 50 493 Tm (PROJECTS) Tj ET
+BT /F2 9.5 Tf 1 0 0 1 50 477 Tm (AI-Powered Plagiarism Detection & Text Humanization Platform \(2026\)) Tj ET
+BT /F1 9 Tf 1 0 0 1 56 464 Tm (- Designed and documented end-to-end RESTful services with JWT authentication; wrote automated API) Tj ET
+BT /F1 9 Tf 1 0 0 1 56 452 Tm (  test suites using Postman to validate edge cases and optimize latency.) Tj ET
+BT /F2 9.5 Tf 1 0 0 1 50 434 Tm (Financial Fraud Detection via Transaction Graphs - ML/AI \(2025 - 2026\)) Tj ET
+BT /F1 9 Tf 1 0 0 1 56 421 Tm (- Solo major project modeling financial transactions as a graph \(accounts/cards as nodes, transactions as) Tj ET
+BT /F1 9 Tf 1 0 0 1 56 409 Tm (  edges\) to detect fraud rings using GNNs \(GraphSAGE/GAT\), benchmarked against tabular baselines.) Tj ET
+BT /F2 9.5 Tf 1 0 0 1 50 391 Tm (Event-Driven Serverless Data Analytics Pipeline - AWS \(2026\)) Tj ET
+BT /F1 9 Tf 1 0 0 1 56 378 Tm (- Troubleshot and benchmarked Lambda memory and timeout configs to optimize pipeline execution under) Tj ET
+BT /F1 9 Tf 1 0 0 1 56 366 Tm (  3 minutes while maintaining high reliability and optimizing S3 storage class to control running cost.) Tj ET
+BT /F2 9.5 Tf 1 0 0 1 50 348 Tm (Elder Care Harmony - Full-Stack Healthcare Platform \(2024\)) Tj ET
+BT /F1 9 Tf 1 0 0 1 56 335 Tm (- Built and deployed a full-stack platform \(React, Node.js, MongoDB, Firebase\) with a relational data) Tj ET
+BT /F1 9 Tf 1 0 0 1 56 323 Tm (  layer powering geo-location search and secure booking for 50+ nursing professionals with Google Maps fallback.) Tj ET
+BT /F2 11 Tf 1 0 0 1 50 298 Tm (SKILLS) Tj ET
+BT /F1 9 Tf 1 0 0 1 50 282 Tm (Languages: Java, Python, JavaScript, C, SQL) Tj ET
+BT /F1 9 Tf 1 0 0 1 50 269 Tm (Backend & Web: Node.js, Spring, REST APIs, React, HTML5, CSS3) Tj ET
+BT /F1 9 Tf 1 0 0 1 50 256 Tm (Databases & Cloud: MongoDB, MySQL, Firebase, AWS \(S3, Lambda, Glue, IAM\)) Tj ET
+BT /F1 9 Tf 1 0 0 1 50 243 Tm (Testing & Tools: Git, Postman, Debugging Tools, VS Code) Tj ET
+BT /F1 9 Tf 1 0 0 1 50 230 Tm (Core CS: Data Structures & Algorithms \(150+ LeetCode\), OOP, DBMS, Operating Systems, Computer Networks) Tj ET
+BT /F2 11 Tf 1 0 0 1 50 205 Tm (LEADERSHIP & CERTIFICATIONS) Tj ET
+BT /F1 9 Tf 1 0 0 1 50 189 Tm (Leadership: Publicity Head \(GDGC DBIT\), Website Dev Lead \(Maths Club\), Event Team \(E-Cell\), NSS Volunteer) Tj ET
+BT /F1 9 Tf 1 0 0 1 50 176 Tm (Certifications: MERN Stack Specialist \(2024-2025\)  |  Google GenAI Study Jam \(2025\)  |  Tecktonix Hackathon Winner \(App Dev\)) Tj ET
+0.75 w 0.65 0.65 0.7 RG 50 678 m 562 678 l S
+0.75 w 0.65 0.65 0.7 RG 50 598 m 562 598 l S
+0.75 w 0.65 0.65 0.7 RG 50 489 m 562 489 l S
+0.75 w 0.65 0.65 0.7 RG 50 294 m 562 294 l S
+0.75 w 0.65 0.65 0.7 RG 50 201 m 562 201 l S
+endstream
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000251 00000 n 
+0000000321 00000 n 
+0000000396 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+5040
+%%EOF

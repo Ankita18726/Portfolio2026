@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" fill="none">
+  <defs>
+    <linearGradient id="bg3" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#101319" />
+      <stop offset="100%" stop-color="#141C2B" />
+    </linearGradient>
+  </defs>
+  <rect width="1280" height="720" fill="url(#bg3)" />
+
+  <!-- Subtle Blueprint Grid -->
+  <g stroke="#60A5FA" stroke-opacity="0.065" stroke-width="1">
+    <path d="M0 90H1280M0 180H1280M0 270H1280M0 360H1280M0 450H1280M0 540H1280M0 630H1280" />
+    <path d="M160 0V720M320 0V720M480 0V720M640 0V720M800 0V720M960 0V720M1120 0V720" />
+  </g>
+
+  <!-- Architecture Container -->
+  <rect x="88" y="88" width="1104" height="416" rx="22" fill="#0E1118" fill-opacity="0.92" stroke="#60A5FA" stroke-opacity="0.3" stroke-width="2" />
+  <text x="128" y="132" fill="#60A5FA" font-family="monospace" font-size="16">AWS EVENT-DRIVEN SERVERLESS ANALYTICS PIPELINE</text>
+  <rect x="920" y="108" width="234" height="34" rx="9" fill="#34D399" fill-opacity="0.14" stroke="#34D399" stroke-opacity="0.45" />
+  <text x="1037" y="130" text-anchor="middle" fill="#6EE7B7" font-family="monospace" font-size="13">EXECUTION: &lt; 3 MINUTES</text>
+
+  <!-- Node 1: S3 Ingestion -->
+  <rect x="128" y="200" width="220" height="175" rx="16" fill="#171B26" stroke="#FBBF24" stroke-opacity="0.5" stroke-width="2" />
+  <text x="238" y="246" text-anchor="middle" fill="#FDE68A" font-family="monospace" font-size="18" font-weight="700">AWS S3</text>
+  <text x="238" y="278" text-anchor="middle" fill="#A6ADBB" font-family="monospace" font-size="13">Event Trigger</text>
+  <text x="238" y="302" text-anchor="middle" fill="#A6ADBB" font-family="monospace" font-size="13">Storage Class</text>
+  <text x="238" y="326" text-anchor="middle" fill="#A6ADBB" font-family="monospace" font-size="13">Cost Optimization</text>
+
+  <!-- Connector 1 -> 2 -->
+  <path d="M356 288H434" stroke="#C77DFF" stroke-width="3" stroke-dasharray="8 6" />
+  <polygon points="444,288 430,280 430,296" fill="#C77DFF" />
+
+  <!-- Node 2: AWS Lambda -->
+  <rect x="452" y="182" width="240" height="210" rx="16" fill="#1A172B" stroke="#C77DFF" stroke-opacity="0.6" stroke-width="2" />
+  <text x="572" y="232" text-anchor="middle" fill="#E0AAFF" font-family="monospace" font-size="19" font-weight="700">AWS Lambda</text>
+  <text x="572" y="266" text-anchor="middle" fill="#A6ADBB" font-family="monospace" font-size="13">Memory &amp; Timeout</text>
+  <text x="572" y="290" text-anchor="middle" fill="#A6ADBB" font-family="monospace" font-size="13">Benchmarked Configs</text>
+  <rect x="484" y="320" width="176" height="44" rx="8" fill="#0D0F14" stroke="#C77DFF" stroke-opacity="0.35" />
+  <text x="572" y="347" text-anchor="middle" fill="#E0AAFF" font-family="monospace" font-size="13">Event Transform</text>
+
+  <!-- Connector 2 -> 3 -->
+  <path d="M700 288H778" stroke="#60A5FA" stroke-width="3" stroke-dasharray="8 6" />
+  <polygon points="788,288 774,280 774,296" fill="#60A5FA" />
+
+  <!-- Node 3: AWS Glue -->
+  <rect x="796" y="200" width="220" height="175" rx="16" fill="#161D2B" stroke="#60A5FA" stroke-opacity="0.55" stroke-width="2" />
+  <text x="906" y="246" text-anchor="middle" fill="#93C5FD" font-family="monospace" font-size="18" font-weight="700">AWS Glue</text>
+  <text x="906" y="278" text-anchor="middle" fill="#A6ADBB" font-family="monospace" font-size="13">ETL Catalog &amp; Jobs</text>
+  <text x="906" y="302" text-anchor="middle" fill="#A6ADBB" font-family="monospace" font-size="13">High Data</text>
+  <text x="906" y="326" text-anchor="middle" fill="#A6ADBB" font-family="monospace" font-size="13">Reliability</text>
+
+  <!-- IAM Security Bar -->
+  <rect x="128" y="420" width="888" height="52" rx="12" fill="#141821" stroke="#34D399" stroke-opacity="0.38" />
+  <text x="572" y="451" text-anchor="middle" fill="#A7F3D0" font-family="monospace" font-size="14">AWS IAM // Least-Privilege Execution Roles &amp; Cross-Service Policies</text>
+
+  <!-- Storage Out -->
+  <rect x="1044" y="200" width="110" height="272" rx="16" fill="#151923" stroke="#C77DFF" stroke-opacity="0.35" />
+  <text x="1099" y="318" text-anchor="middle" fill="#E0AAFF" font-family="monospace" font-size="15" font-weight="700">S3</text>
+  <text x="1099" y="346" text-anchor="middle" fill="#A6ADBB" font-family="monospace" font-size="12">Analytics</text>
+  <text x="1099" y="366" text-anchor="middle" fill="#A6ADBB" font-family="monospace" font-size="12">Sink</text>
+
+  <!-- Footer Label -->
+  <rect x="88" y="538" width="1104" height="74" rx="14" fill="#151822" stroke="#C77DFF" stroke-opacity="0.28" />
+  <text x="640" y="572" text-anchor="middle" fill="#F4F5F9" font-family="sans-serif" font-size="22" font-weight="700">AWS Serverless Architecture Diagram</text>
+  <text x="640" y="598" text-anchor="middle" fill="#A6ADBB" font-family="monospace" font-size="14">[ADD PROJECT SCREENSHOT HERE — src/assets/projects/aws-serverless-preview.svg]</text>
+</svg>

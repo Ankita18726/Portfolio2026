@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" fill="none">
+  <defs>
+    <linearGradient id="bg1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#11131A" />
+      <stop offset="55%" stop-color="#191B24" />
+      <stop offset="100%" stop-color="#1E172B" />
+    </linearGradient>
+    <radialGradient id="glow1" cx="72%" cy="28%" r="45%">
+      <stop offset="0%" stop-color="#C77DFF" stop-opacity="0.28" />
+      <stop offset="100%" stop-color="#C77DFF" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+  <rect width="1280" height="720" fill="url(#bg1)" />
+  <rect width="1280" height="720" fill="url(#glow1)" />
+
+  <!-- Grid -->
+  <g stroke="#C77DFF" stroke-opacity="0.06" stroke-width="1">
+    <path d="M0 90H1280M0 180H1280M0 270H1280M0 360H1280M0 450H1280M0 540H1280M0 630H1280" />
+    <path d="M160 0V720M320 0V720M480 0V720M640 0V720M800 0V720M960 0V720M1120 0V720" />
+  </g>
+
+  <!-- Browser Window Frame -->
+  <rect x="92" y="74" width="1096" height="572" rx="22" fill="#0E1016" fill-opacity="0.92" stroke="#C77DFF" stroke-opacity="0.35" stroke-width="2" />
+  <path d="M92 96C92 83.85 101.85 74 114 74H1166C1178.15 74 1188 83.85 1188 96V128H92V96Z" fill="#171A23" />
+  <circle cx="132" cy="101" r="7" fill="#FF5F56" />
+  <circle cx="156" cy="101" r="7" fill="#FFBD2E" />
+  <circle cx="180" cy="101" r="7" fill="#27C93F" />
+  <rect x="240" y="88" width="420" height="26" rx="8" fill="#0D0F14" stroke="#FFFFFF" stroke-opacity="0.08" />
+  <text x="260" y="106" fill="#A6ADBB" font-family="monospace" font-size="14">POST /api/v1/analyze-humanize • JWT Bearer Verified</text>
+  <rect x="970" y="88" width="186" height="26" rx="8" fill="#C77DFF" fill-opacity="0.16" stroke="#C77DFF" stroke-opacity="0.45" />
+  <text x="1063" y="106" text-anchor="middle" fill="#E0AAFF" font-family="monospace" font-size="13">POSTMAN SUITE: PASS</text>
+
+  <!-- Left Panel: Source Input -->
+  <rect x="132" y="162" width="480" height="340" rx="16" fill="#151822" stroke="#FFFFFF" stroke-opacity="0.1" />
+  <text x="160" y="198" fill="#E0AAFF" font-family="monospace" font-size="15">01 // SOURCE DOCUMENT ANALYSIS</text>
+  <rect x="160" y="220" width="424" height="14" rx="5" fill="#2D3244" />
+  <rect x="160" y="248" width="380" height="14" rx="5" fill="#C77DFF" fill-opacity="0.32" />
+  <rect x="160" y="276" width="405" height="14" rx="5" fill="#2D3244" />
+  <rect x="160" y="304" width="320" height="14" rx="5" fill="#FB7185" fill-opacity="0.32" />
+  <rect x="160" y="332" width="390" height="14" rx="5" fill="#2D3244" />
+  <rect x="160" y="388" width="180" height="44" rx="10" fill="#C77DFF" fill-opacity="0.22" stroke="#C77DFF" stroke-opacity="0.5" />
+  <text x="250" y="415" text-anchor="middle" fill="#FFFFFF" font-family="monospace" font-size="14">SCAN &amp; HUMANIZE</text>
+
+  <!-- Right Panel: Humanized Output & Auth Pipeline -->
+  <rect x="644" y="162" width="504" height="340" rx="16" fill="#151822" stroke="#60A5FA" stroke-opacity="0.24" />
+  <text x="672" y="198" fill="#60A5FA" font-family="monospace" font-size="15">02 // RESTFUL PIPELINE &amp; OUTPUT</text>
+  <rect x="672" y="220" width="448" height="14" rx="5" fill="#34D399" fill-opacity="0.24" />
+  <rect x="672" y="248" width="410" height="14" rx="5" fill="#2D3244" />
+  <rect x="672" y="276" width="435" height="14" rx="5" fill="#34D399" fill-opacity="0.24" />
+  <rect x="672" y="304" width="365" height="14" rx="5" fill="#2D3244" />
+  <rect x="672" y="352" width="448" height="114" rx="12" fill="#0D0F14" stroke="#FFFFFF" stroke-opacity="0.08" />
+  <text x="692" y="384" fill="#34D399" font-family="monospace" font-size="14">[JWT] Token validated • Role: authenticated_user</text>
+  <text x="692" y="412" fill="#A6ADBB" font-family="monospace" font-size="14">[API] Edge cases verified via automated Postman suite</text>
+  <text x="692" y="440" fill="#E0AAFF" font-family="monospace" font-size="14">[AI]  Semantic rewrite &amp; latency optimization active</text>
+
+  <!-- Footer Label -->
+  <rect x="132" y="532" width="1016" height="74" rx="14" fill="#161924" stroke="#C77DFF" stroke-opacity="0.26" />
+  <text x="640" y="566" text-anchor="middle" fill="#F4F5F9" font-family="sans-serif" font-size="22" font-weight="700">Plagiarism Detection Platform Preview</text>
+  <text x="640" y="592" text-anchor="middle" fill="#A6ADBB" font-family="monospace" font-size="14">[ADD PROJECT SCREENSHOT HERE — src/assets/projects/plagiarism-preview.svg]</text>
+</svg>
